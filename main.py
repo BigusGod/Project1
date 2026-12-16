@@ -1,6 +1,6 @@
 import random
 import telebot
-bot = telebot.TeleBot("8630805925:AAGlavv3HBOzV1CLbOd1DRpKno-mVn5GnT4")
+bot = telebot.TeleBot("")
 
 
 @bot.message_handler(commands=["start"])
