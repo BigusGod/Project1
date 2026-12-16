@@ -20,11 +20,19 @@ def facts(message):
         file_name = "facts/trash.txt"
     elif message.text == "Глобальное потепление":
         file_name = "facts/climate.txt"
+    elif message.text == "Вода":
+        file_name = "facts/water.txt"
+    elif message.text == "Леса":
+        file_name = "facts/forests.txt"
+    elif message.text == "Животные":
+        file_name = "facts/animals.txt"
+    elif message.text == "Энергия":
+        file_name = "facts/energy.txt"
     else:
         bot.send_message(message.chat.id, "Такой категории нет!")
         return
-
-    with open(file_name) as file:
+    #Без этой фигни бот выдавал что-то очень страшное
+    with open(file_name, "r", encoding="utf-8") as file:
         facts = file.read().split("\n\n")
 
     fact = random.choice(facts)
